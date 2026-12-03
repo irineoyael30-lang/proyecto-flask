@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de eventos</title>
+    <link rel="stylesheet" href="/static/estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Panel de eventos</h1>
+        <p>Registro de actividad del laboratorio educativo.</p>
+
+        {% if eventos %}
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Evento</th>
+                <th>Fecha</th>
+            </tr>
+
+            {% for evento in eventos %}
+            <tr>
+                <td>{{ evento[0] }}</td>
+                <td>{{ evento[1] }}</td>
+                <td>{{ evento[2] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p>Aún no hay eventos registrados.</p>
+        {% endif %}
+
+        <br>
+        <a href="/">Volver al inicio</a>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+<title>Instagram | Simulación educativa</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fafafa;
+    color: #262626;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 245px;
+    height: 100vh;
+    border-right: 1px solid #dbdbdb;
+    padding: 35px 24px;
+    background: white;
+}
+
+.logo {
+    font-family: cursive;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.menu div {
+    padding: 15px 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.menu div:hover {
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+.main {
+    margin-left: 245px;
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    padding: 35px 20px;
+}
+
+.content {
+    width: 470px;
+}
+
+.stories {
+    display: flex;
+    gap: 18px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 18px 12px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.story {
+    text-align: center;
+    min-width: 65px;
+    font-size: 12px;
+}
+
+.circle {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    padding: 3px;
+    background: linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+    margin: auto auto 6px;
+}
+
+.circle img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid white;
+    object-fit: cover;
+}
+
+.post {
+    background: white;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    gap: 10px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.username {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.post-image {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    display: block;
+}
+
+.actions {
+    padding: 12px;
+    font-size: 25px;
+    letter-spacing: 7px;
+}
+
+.caption {
+    padding: 0 12px 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.right {
+    width: 290px;
+    padding-top: 15px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.suggestion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.follow {
+    color: #0095f6;
+    font-weight: bold;
+}
+
+.demo {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: #222;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+@media(max-width:1000px) {
+    .right {
+        display: none;
+    }
+}
+
+@media(max-width:700px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .post-image {
+        height: auto;
+        aspect-ratio: 1/1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<aside class="sidebar">
+    <div class="logo">Instagram</div>
+
+    <div class="menu">
+        <div>🏠 Inicio</div>
+        <div>🔍 Buscar</div>
+        <div>🧭 Explorar</div>
+        <div>🎬 Reels</div>
+        <div>✉️ Mensajes</div>
+        <div>❤️ Notificaciones</div>
+        <div>➕ Crear</div>
+        <div>👤 Perfil</div>
+        <div>☰ Más</div>
+    </div>
+</aside>
+
+<main class="main">
+
+<section class="content">
+
+    <div class="stories">
+
+        <div class="story">
+            <div class="circle">
+                <img src="https://i.pravatar.cc/100?img=12">
+            </div>
+            Tu historia
+        </div>
+
+        <div class="story">
+            <div class="circle">
+                <img src="https://i.pravatar.cc/100?img=33">
+            </div>
+            sofia
+        </div>
+
+        <div class="story">
+            <div class="circle">
+                <img src="https://i.pravatar.cc/100?img=15">
+            </div>
+            alex
+        </div>
+
+        <div class="story">
+            <div class="circle">
+                <img src="https://i.pravatar.cc/100?img=44">
+            </div>
+            carlos
+        </div>
+
+        <div class="story">
+            <div class="circle">
+                <img src="https://i.pravatar.cc/100?img=25">
+            </div>
+            maria
+        </div>
+
+    </div>
+
+    <article class="post">
+
+        <div class="post-header">
+            <img class="avatar"
+            src="https://i.pravatar.cc/100?img=11">
+
+            <span class="username">usuario_demo</span>
+        </div>
+
+        <img class="post-image"
+        src="https://picsum.photos/id/1015/700/700">
+
+        <div class="actions">♡　💬　➤</div>
+
+        <div class="caption">
+            <b>usuario_demo</b>
+            Disfrutando de un día increíble 📸
+            <br><br>
+            <span style="color:#8e8e8e">
+                Ver los 24 comentarios
+            </span>
+        </div>
+
+    </article>
+
+    <article class="post">
+
+        <div class="post-header">
+            <img class="avatar"
+            src="https://i.pravatar.cc/100?img=22">
+
+            <span class="username">fotografia_demo</span>
+        </div>
+
+        <img class="post-image"
+        src="https://picsum.photos/id/1039/700/700">
+
+        <div class="actions">♡　💬　➤</div>
+
+        <div class="caption">
+            <b>fotografia_demo</b>
+            Nuevos lugares, nuevas experiencias ✨
+        </div>
+
+    </article>
+
+</section>
+
+<aside class="right">
+
+    <div class="profile">
+        <img src="https://i.pravatar.cc/100?img=12">
+
+        <div>
+            <b>usuario_demo</b>
+            <p style="color:#8e8e8e;font-size:13px">
+                Usuario de demostración
+            </p>
+        </div>
+    </div>
+
+    <p style="color:#8e8e8e;font-weight:bold;font-size:14px">
+        Sugerencias para ti
+    </p>
+
+    <div class="suggestion">
+        <b>sofia_demo</b>
+        <span class="follow">Seguir</span>
+    </div>
+
+    <div class="suggestion">
+        <b>alex_demo</b>
+        <span class="follow">Seguir</span>
+    </div>
+
+    <div class="suggestion">
+        <b>maria_demo</b>
+        <span class="follow">Seguir</span>
+    </div>
+
+</aside>
+
+</main>
+
+<div class="demo">
+    SIMULACIÓN EDUCATIVA
+</div>
+
+</body>
+</html>
