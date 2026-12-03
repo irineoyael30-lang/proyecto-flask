@@ -1,200 +1,124 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Instagram - Demostración Educativa</title>
+
+    <title>Laboratorio de Seguridad</title>
+
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-family: Arial, sans-serif;
         }
 
         body {
-            background-color: #ffffff;
+            background: #ffffff;
             display: flex;
-            flex-direction: column;
+            justify-content: center;
             align-items: center;
             min-height: 100vh;
-            padding-top: 40px;
         }
 
-        .contenedor-principal {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
+        .contenedor {
             width: 350px;
-        }
-
-        .caja-login {
-            border: 1px solid #dbdbdb;
-            background-color: #ffffff;
-            padding: 40px 40px 20px;
-            width: 100%;
             text-align: center;
         }
 
-        /* Logo de Instagram con la fuente correcta */
+        .caja {
+            border: 1px solid #dbdbdb;
+            padding: 40px;
+            background: white;
+        }
+
         .logo {
-            font-family: 'Segoe Script', 'Billabong', cursive;
-            font-size: 48px;
-            font-weight: normal;
-            margin-bottom: 20px;
+            font-size: 30px;
+            font-weight: bold;
             color: #262626;
+            margin-bottom: 15px;
         }
 
         .subtitulo {
             font-size: 14px;
-            color: #8e8e8e;
+            color: #777;
             margin-bottom: 30px;
         }
 
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-
-        input {
-            width: 100%;
-            height: 40px;
-            padding: 0 8px;
-            background: #fafafa;
-            border: 1px solid #dbdbdb;
-            border-radius: 4px;
+        .aviso {
+            background: #f5f5f5;
+            padding: 15px;
             font-size: 13px;
-            outline: none;
-            transition: border 0.2s;
-        }
-
-        input:focus {
-            border-color: #a8a8a8;
+            line-height: 1.5;
+            color: #444;
+            margin-bottom: 20px;
+            border-radius: 5px;
         }
 
         button {
             width: 100%;
-            height: 36px;
-            background: #0095f6;
-            color: #ffffff;
+            height: 40px;
             border: none;
-            border-radius: 4px;
-            font-weight: 600;
+            border-radius: 5px;
+            background: #0095f6;
+            color: white;
             font-size: 14px;
-            margin: 8px 0 20px;
+            font-weight: bold;
             cursor: pointer;
-            transition: background 0.2s;
         }
 
         button:hover {
-            background: #0082e4;
+            background: #007ac8;
         }
 
-        .separador {
-            display: flex;
-            align-items: center;
-            margin: 10px 0 20px;
-        }
-
-        .linea {
-            flex: 1;
-            height: 1px;
-            background: #dbdbdb;
-        }
-
-        .texto-o {
-            padding: 0 18px;
-            color: #8e8e8e;
-            font-size: 13px;
-            font-weight: 600;
-        }
-
-        .facebook-link {
-            color: #385185;
-            font-size: 14px;
-            font-weight: 600;
-            text-decoration: none;
-            margin-bottom: 20px;
-            display: inline-block;
-        }
-
-        .facebook-link::before {
-            content: "f";
-            background: #385185;
-            color: white;
-            font-size: 12px;
-            font-weight: bold;
-            padding: 0 6px;
-            border-radius: 2px;
-            margin-right: 8px;
-        }
-
-        .olvidada {
-            font-size: 12px;
-            color: #00376b;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 40px;
-        }
-
-        .caja-registro {
-            border: 1px solid #dbdbdb;
-            background: #ffffff;
-            padding: 20px;
-            width: 100%;
-            text-align: center;
-            font-size: 14px;
-            margin-bottom: 10px;
-        }
-
-        .caja-registro a {
-            color: #0095f6;
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .aviso-educativo {
+        .pie {
+            margin-top: 25px;
             font-size: 11px;
-            color: #8e8e8e;
-            margin-top: 20px;
-            text-align: center;
+            color: #888;
             line-height: 1.5;
         }
     </style>
-</head>
-<body>
-    <div class="contenedor-principal">
-        <div class="caja-login">
-            <h1 class="logo">Instagram</h1>
-            <p class="subtitulo">Demostración educativa</p>
-            
-            <form action="guardar.php" method="POST">
-                <input type="text" name="usuario" placeholder="Usuario de demostración" required>
-                <input type="password" name="contrasena" placeholder="Contraseña ficticia" required>
-                <button type="submit">Entrar a la demostración</button>
-            </form>
 
-            <div class="separador">
-                <div class="linea"></div>
-                <span class="texto-o">o</span>
-                <div class="linea"></div>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <div class="caja">
+
+            <h1 class="logo">Laboratorio</h1>
+
+            <p class="subtitulo">
+                Seguridad informática
+            </p>
+
+            <div class="aviso">
+                Este ejercicio permite conocer el funcionamiento
+                de las simulaciones de phishing y aprender a
+                identificar posibles riesgos de seguridad.
+                No solicita ni almacena contraseñas.
             </div>
 
-            <a href="#" class="facebook-link">Continuar con Facebook (demostración)</a>
-            
-            <a href="#" class="olvidada">¿Olvidaste tu contraseña?</a>
+            <form action="/simular" method="POST">
+
+                <button type="submit">
+                    Iniciar ejercicio
+                </button>
+
+            </form>
+
         </div>
 
-        <div class="caja-registro">
-            ¿No tienes cuenta? <a href="#">Regístrate</a>
-        </div>
-
-        <p class="aviso-educativo">
-            Laboratorio educativo — No se recopilan credenciales reales.<br>
-            Este es un ejercicio sobre concientización de phishing.
+        <p class="pie">
+            Proyecto académico de informática.
+            <br>
+            Concientización y seguridad digital.
         </p>
+
     </div>
+
 </body>
 </html>
