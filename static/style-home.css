@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    border-bottom: 1px solid rgb(219, 219, 219);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: auto;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.search {
+    background: #efefef;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    width: 260px;
+    outline: none;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.nav-perfil {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* LAYOUT */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    padding: 20px 15px;
+    align-items: flex-start;
+}
+
+.feed {
+    flex: 1;
+    max-width: 470px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* HISTORIAS */
+.stories {
+    background: white;
+    border: 1px solid rgb(219, 219, 219);
+    border-radius: 8px;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+.story {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+}
+
+.story img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #d62976;
+    padding: 2px;
+    background: white;
+}
+
+/* POST */
+.post {
+    background: white;
+    border: 1px solid rgb(219, 219, 219);
+    border-radius: 8px;
+    padding-bottom: 10px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+}
+
+.post-header img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dots {
+    margin-left: auto;
+    font-weight: 700;
+}
+
+.post-img {
+    width: 100%;
+    display: block;
+    background: #efefef;
+    min-height: 300px;
+    object-fit: cover;
+}
+
+.post-actions {
+    display: flex;
+    gap: 12px;
+    font-size: 22px;
+    padding: 10px 12px 5px;
+    cursor: pointer;
+}
+
+.likes, .caption, .comments {
+    padding: 3px 12px;
+    font-size: 14px;
+}
+
+.comments {
+    color: #737373;
+}
+
+.add-comment {
+    display: flex;
+    border-top: 1px solid rgb(219, 219, 219);
+    margin-top: 10px;
+    padding: 10px 12px 0;
+}
+
+.add-comment input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.add-comment button {
+    border: none;
+    background: none;
+    color: #0095f6;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 320px;
+    position: sticky;
+    top: 80px;
+}
+
+.my-profile, .suggestion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.my-profile img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.my-profile p, .suggestion p {
+    color: #737373;
+    font-size: 12px;
+}
+
+.my-profile a, .suggestion a {
+    margin-left: auto;
+    color: #0095f6;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.suggestions-title {
+    display: flex;
+    justify-content: space-between;
+    color: #737373;
+    font-size: 14px;
+    margin: 20px 0 15px;
+}
+
+.suggestion img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
