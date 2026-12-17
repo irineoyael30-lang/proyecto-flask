@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/instagram-icon.png">
+    <link rel="stylesheet" href="css/style-home.css">
+    <title>Inicio - IG | Programación Creativa</title>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Instagram</h1>
+            <input type="text" class="search" placeholder="🔍  Buscar">
+            <div class="nav-icons">
+                <span>⌂</span>
+                <span>✉</span>
+                <span>＋</span>
+                <span>♡</span>
+                <img src="img/perfil.jpg" class="nav-perfil" alt="perfil">
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- FEED -->
+        <main class="feed">
+            <!-- HISTORIAS -->
+            <div class="stories">
+                <div class="story">
+                    <img src="img/perfil.jpg" alt="tu historia">
+                    <p>tu_historia</p>
+                </div>
+                <div class="story">
+                    <img src="img/amigo1.jpg" alt="amigo 1">
+                    <p>amigo_1</p>
+                </div>
+                <div class="story">
+                    <img src="img/amigo2.jpg" alt="amigo 2">
+                    <p>amigo_2</p>
+                </div>
+                <div class="story">
+                    <img src="img/amigo3.jpg" alt="amigo 3">
+                    <p>amigo_3</p>
+                </div>
+                <div class="story">
+                    <img src="img/amigo4.jpg" alt="amigo 4">
+                    <p>amigo_4</p>
+                </div>
+            </div>
+
+            <!-- POST -->
+            <article class="post">
+                <div class="post-header">
+                    <img src="img/amigo1.jpg" alt="usuario">
+                    <b>usuario_creativo</b>
+                    <span class="dots">...</span>
+                </div>
+
+                <img src="img/post1.jpg" class="post-img" alt="Foto del post">
+
+                <div class="post-actions">
+                    <span>♡</span>
+                    <span>💬</span>
+                    <span>➤</span>
+                </div>
+                <p class="likes"><b>1,234 Me gusta</b></p>
+                <p class="caption"><b>usuario_creativo</b> Mi primer clon de Instagram 🔥</p>
+                <p class="comments">Ver los 45 comentarios</p>
+                <div class="add-comment">
+                    <input type="text" placeholder="Agrega un comentario...">
+                    <button>Publicar</button>
+                </div>
+            </article>
+        </main>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="my-profile">
+                <img src="img/perfil.jpg" alt="tu perfil">
+                <div>
+                    <b>tu_usuario</b>
+                    <p>Tu nombre</p>
+                </div>
+                <a href="login.html">Cambiar</a>
+            </div>
+
+            <div class="suggestions-title">
+                <p>Sugerencias para ti</p>
+                <b>Ver todo</b>
+            </div>
+
+            <div class="suggestion">
+                <img src="img/sug1.jpg" alt="sugerencia">
+                <div>
+                    <b>programacion_creativa</b>
+                    <p>Sugerido para ti</p>
+                </div>
+                <a href="#">Seguir</a>
+            </div>
+
+            <div class="suggestion">
+                <img src="img/sug2.jpg" alt="sugerencia">
+                <div>
+                    <b>diseño_ui</b>
+                    <p>Sugerido para ti</p>
+                </div>
+                <a href="#">Seguir</a>
+            </div>
+
+            <div class="suggestion">
+                <img src="img/sug3.jpg" alt="sugerencia">
+                <div>
+                    <b>codigo_diario</b>
+                    <p>Sugerido para ti</p>
+                </div>
+                <a href="#">Seguir</a>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
