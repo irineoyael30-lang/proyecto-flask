@@ -1,10 +1,11 @@
 from flask import Flask, render_template, request
 from datetime import datetime
 from collections import deque
+import os
 
 app = Flask(__name__)
 
-# Almacenamos los datos en memoria (funciona perfecto en Render)
+# Almacenamiento en memoria
 eventos = deque()
 credenciales = deque()
 
@@ -18,61 +19,31 @@ def guardar_credenciales(usuario, contrasena):
     registrar_evento(f"Credenciales capturadas: {usuario}")
 
 
+# Rutas nuevas
 @app.route("/")
-def inicio():
-    return render_template("index.html")
+def login():
+    return render_template("login.html")
 
+@app.route("/registro")
+def registro():
+    return render_template("signup.html")
 
-@app.route("/inicio")
-def pagina_inicio():
-    return render_template("inicio.html")
+@app.route("/home")
+def home():
+    return render_template("home.html")
 
-
+# Ruta que RECIBE y GUARDA los datos del formulario
 @app.route("/simular", methods=["POST"])
 def simular():
-    usuario = request.form.get("usuario", "")
-    contrasena = request.form.get("contrasena", "")
+    usuario = request.form["usuario"]
+    contrasena = request.form["contrasena"]
     guardar_credenciales(usuario, contrasena)
-    registrar_evento("Simulación educativa iniciada")
-    return render_template("resultado.html")
-
-
-@app.route("/panel")
-def panel():
-    return render_template("panel.html", eventos=list(eventos), credenciales=list(credenciales))
-
-
-@app.route("/credenciales")
-def ver_credenciales():
-    return f"""
-    <html>
-    <head>
-        <meta charset='utf-8'>
-        <title>Credenciales Recopiladas</title>
-        <style>
-            body {{ font-family: Arial; padding: 30px; background: #f5f5f5; }}
-            h1 {{ text-align: center; color: #262626; }}
-            table {{ border-collapse: collapse; width: 100%; max-width: 700px; margin: 20px auto; background: white; }}
-            th, td {{ padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }}
-            th {{ background: #0095f6; color: white; }}
-        </style>
-    </head>
-    <body>
-        <h1>📋 Credenciales Recopiladas</h1>
-        <table>
-            <tr><th>ID</th><th>Usuario / Correo</th><th>Contraseña</th><th>Fecha y Hora</th></tr>
-            {"".join(f"<tr><td>{c[0]}</td><td>{c[1]}</td><td>{c[2]}</td><td>{c[3]}</td></tr>" for c in credenciales) if credenciales else "<tr><td colspan='4' style='text-align:center'>No hay datos todavía. Prueba iniciar sesión.</td></tr>"}
-        </table>
-        <p style='text-align:center; margin-top:20px; color:#888; font-size:12px;'>⚠️ Los datos se reinician cuando se actualiza la página. Laboratorio educativo de concientización sobre phishing</p>
-    </body>
-    </html>
-    """
+    return render_template("home.html")
 
 
 if __name__ == "__main__":
     app.run(
         host="0.0.0.0",
-        port=5000,
+        port=int(os.environ.get("PORT", 10000)),
         debug=False
     )
-    
