@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="img/instagram-icon.png">
-    <link rel="stylesheet" href="css/style-login.css">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/instagram-icon.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style-login.css') }}">
     <title>Iniciar sesión - IG | Programación Creativa</title>
 </head>
 <body>
@@ -38,13 +38,13 @@
             </div>
 
             <div class="form form-signup">
-                <p>¿No tienes una cuenta? <a href="signup.html">Regístrate</a></p>
+                <p>¿No tienes una cuenta? <a href="{{ url_for('registro') }}">Regístrate</a></p>
             </div>
 
             <p class="get-app">Descarga la app.</p>
             <div class="app-buttons">
-                <img src="img/google-play.png" alt="Google Play">
-                <img src="img/app-store.png" alt="App Store">
+                <img src="{{ url_for('static', filename='img/google-play.png') }}" alt="Google Play">
+                <img src="{{ url_for('static', filename='img/app-store.png') }}" alt="App Store">
             </div>
         </div>
     </div>
